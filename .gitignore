@@ -1,0 +1,16 @@
+# Local binaries and generated machine code
+*.exe
+*.o
+*.out
+*.bin
+*.hex
+
+# PlatformIO / embedded build output
+.pio/
+.vscode/
+
+# Local logs and simulator workspace files
+*.log
+*.workspace
+*.pdsbak
+
